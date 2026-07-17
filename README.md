@@ -18,7 +18,6 @@ A Machine Learning-based SMS Spam Detection application that classifies text mes
 SMS-Spam-Detection/
 │
 ├── App.py                  # Streamlit application
-├── App.ipynb               # Application notebook
 ├── Spam-detection.ipynb    # Model training notebook
 ├── spam.csv                # Dataset
 ├── model.plk               # Trained ML model
